@@ -1,171 +1,324 @@
 <!doctype html>
 <html lang="hi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827">
-<meta name="description" content="Ranjeet Electrical Services Mumbai में House Wiring, Flat Wiring, Light & Fan Fitting, Electrical Repair और Maintenance की सेवाएं। काम के लिए WhatsApp पर संपर्क करें।">
-<meta name="keywords" content="Ranjeet Electrical Services, Electrician Mumbai, Electrician in Mumbai, House Wiring Mumbai, Flat Wiring Mumbai, Electrical Repair Mumbai, Light Fitting Mumbai">
-<meta name="author" content="Ranjeet Electrical Services">
-<meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="googlebot" content="index, follow">
-<link rel="canonical" href="https://YOUR-WEBSITE.vercel.app/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ranjeet Electrical Services | Electrician in Mumbai">
-<meta property="og:description" content="Mumbai में House Wiring, Flat Wiring, Electrical Repair और Fitting सेवाओं के लिए संपर्क करें।">
-<meta property="og:url" content="https://YOUR-WEBSITE.vercel.app/">
-<meta property="og:site_name" content="Ranjeet Electrical Services">
-<meta name="twitter:card" content="summary">
-<title>Ranjeet Electrical Services | Electrician in Mumbai</title>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Ranjeet Electrical Services",
-  "description": "Electrician services in Mumbai including house wiring, flat wiring, light and fan fitting, electrical repair and maintenance.",
-  "telephone": "+919170421386",
-  "areaServed": {
-    "@type": "City",
-    "name": "Mumbai"
-  },
-  "serviceType": [
-    "House Wiring",
-    "Flat Wiring",
-    "Light and Fan Fitting",
-    "Electrical Repair",
-    "Electrical Maintenance",
-    "New Electrical Installation"
-  ],
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+919170421386",
-    "contactType": "customer service",
-    "availableLanguage": ["Hindi", "English"]
-  }
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f4c81">
+  <title>Ranjeet Electrical Services — मुंबई</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f6fa;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --brand: #0f4c81;
+      --brand-dark: #093256;
+      --accent: #f59e0b;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      background: var(--brand);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12);
+    }
+
+    .nav-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    nav a:hover {
+      background: var(--accent);
+      color: var(--ink);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+      color: #ffffff;
+      padding: 36px 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      line-height: 1.25;
+    }
+
+    .hero p {
+      margin: 0 0 18px;
+      color: #e2e8f0;
+      max-width: 680px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      background: var(--accent);
+      color: var(--ink);
+      border: 0;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    section {
+      padding: 28px 0;
+    }
+
+    section.alt {
+      background: #e9eff6;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--brand);
+      font-size: 1.4rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      color: var(--brand-dark);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .checks {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .form-box {
+      display: grid;
+      gap: 10px;
+      max-width: 540px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+
+    footer {
+      background: var(--brand-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 18px 16px;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="logo" href="#">RANJEET <span>ELECTRICAL</span></a><nav class="navlinks"><a href="#services">Services</a><a href="#rates">Rate List</a><a href="#gallery">Our Work</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/919170421386" target="_blank">WhatsApp</a></div></header>
-<main>
-<div class="hero"><div class="wrap heroGrid"><div><div class="tag">PROFESSIONAL ELECTRICIAN SERVICES</div><h1>आपके घर की बिजली का <em>भरोसेमंद</em> समाधान।</h1><p class="lead">House Wiring, Flat Wiring, Electrical Repair और Fitting के लिए संपर्क करें। साफ-सुथरा काम और सुरक्षा पर पूरा ध्यान।</p><div class="actions"><a class="btn" href="https://wa.me/919170421386?text=Namaste%2C%20mujhe%20electrician%20service%20chahiye" target="_blank">काम बुक करें ↗</a><a class="btn outline" href="#gallery">हमारा काम देखें</a></div></div><div class="heroBox"><div class="bolt">ϟ</div><h2>Electrical Work, Done Right.</h2><p class="muted">घर, फ्लैट और electrical installation की जरूरतों के लिए संपर्क करें।</p><p>✓ Quality Work<br>✓ Safety First<br>✓ Direct WhatsApp Contact</p></div></div></div>
-<section id="services"><div class="wrap"><div class="heading"><small>WHAT WE DO</small><h2>हमारी इलेक्ट्रिकल सर्विस</h2><p class="muted">अपनी जरूरत बताइए—काम और जगह देखकर सही अनुमान दिया जाएगा।</p></div><div class="grid">
-<div class="card"><div class="ico">🏠</div><h3>House Wiring</h3><p>नए घर की वायरिंग, पॉइंट और स्विच फिटिंग।</p></div>
-<div class="card"><div class="ico">🏢</div><h3>Flat Wiring</h3><p>फ्लैट और अपार्टमेंट की electrical wiring व fitting।</p></div>
-<div class="card"><div class="ico">💡</div><h3>Light & Fan Fitting</h3><p>लाइट, पंखा, स्विच और सॉकेट की फिटिंग।</p></div>
-<div class="card"><div class="ico">🔧</div><h3>Electrical Repair</h3><p>सामान्य electrical खराबी की जांच और मरम्मत।</p></div>
-<div class="card"><div class="ico">🧰</div><h3>Maintenance</h3><p>पुरानी वायरिंग और electrical points की जांच।</p></div>
-<div class="card"><div class="ico">📐</div><h3>New Installation</h3><p>नए electrical points और installation।</p></div>
-</div></div></section>
-<section class="alt" id="rates"><div class="wrap"><div class="heading"><small>RATE LIST</small><h2>काम की रेट लिस्ट</h2><p class="muted">अंतिम कीमत काम की मात्रा, साइट और सामग्री के अनुसार तय होगी।</p></div><div class="rates">
-<div class="rate"><div><b>House Wiring</b><small>घर की वायरिंग</small></div><div class="price">साइट देखकर</div></div>
-<div class="rate"><div><b>Flat Wiring</b><small>फ्लैट वायरिंग</small></div><div class="price">साइट देखकर</div></div>
-<div class="rate"><div><b>Light / Fan Fitting</b><small>लाइट और पंखा फिटिंग</small></div><div class="price">काम के अनुसार</div></div>
-<div class="rate"><div><b>Repairing</b><small>इलेक्ट्रिकल रिपेयर</small></div><div class="price">जांच के बाद</div></div>
-</div></div></section>
-<section id="gallery"><div class="wrap"><div class="heading"><small>OUR WORK</small><h2>हमारे काम की तस्वीरें</h2><p class="muted">आपके द्वारा अपलोड की गई असली तस्वीरें यहाँ दिखाई देंगी।</p></div><div id="galleryGrid" class="gallery"><div class="empty">फोटो गैलरी चालू करने के लिए नीचे दिए गए सेटअप में Supabase जोड़ें।</div></div></div></section>
-<section class="alt" id="contact"><div class="wrap"><div class="heading"><small>GET IN TOUCH</small><h2>काम के लिए संपर्क करें</h2></div><div class="contact"><div class="contactBox"><h2>Ranjeet Electrical Services</h2><p class="muted">House Wiring • Flat Wiring • Repair • Fitting</p><p>📞 9170421386</p><a class="btn" href="https://wa.me/919170421386?text=Namaste%2C%20mujhe%20electrician%20service%20chahiye" target="_blank">WhatsApp पर बात करें ↗</a></div><div class="contactBox"><h3>अपनी जरूरत भेजें</h3><label>आपका नाम</label><input id="custName" placeholder="नाम लिखें"><label>काम की जानकारी</label><textarea id="custMsg" rows="3" placeholder="जैसे: 2BHK फ्लैट की वायरिंग करवानी है"></textarea><button class="btn" onclick="sendEnquiry()">मैसेज भेजें ↗</button></div></div></div></section>
-<section id="admin"><div class="wrap"><div class="heading"><small>PRIVATE ACCESS</small><h2>Admin Panel</h2><p class="muted">फोटो अपलोड और डिलीट के लिए Supabase सेटअप जरूरी है।</p></div><div class="admin"><p id="setupMsg" class="muted">Supabase URL और public anon key भरने के बाद Admin Login उपलब्ध होगा। सेटअप की जानकारी ZIP में README में है।</p><div id="loginBox" class="hidden"><label>Admin Email</label><input id="email" type="email"><label>Password</label><input id="password" type="password"><button class="btn" onclick="login()">Login</button></div><div id="adminBox" class="hidden"><button class="btn outline" onclick="logout()">Logout</button><div class="adminGrid"><div><label>काम की फोटो</label><input type="file" id="photo" accept="image/*"></div><div><label>फोटो का विवरण</label><input id="caption" placeholder="जैसे: Flat Wiring"></div></div><button class="btn" onclick="upload()">फोटो अपलोड करें</button><p id="status" class="muted"></p><div id="adminPhotos" class="adminPhotos"></div></div></div></div></section>
-</main><footer><div class="wrap">© <span id="year"></span> Ranjeet Electrical Services. All rights reserved.</div></footer>
-<script>
-document.getElementById('year').textContent=new Date().getFullYear();
-const SUPABASE_URL='YOUR_SUPABASE_URL';
-const SUPABASE_ANON_KEY='YOUR_SUPABASE_ANON_KEY';
-const BUCKET='work-photos';let db=null,admin=false;
-function sendEnquiry(){let n=document.getElementById('custName').value.trim(),m=document.getElementById('custMsg').value.trim();open('https://wa.me/919170421386?text='+encodeURIComponent('Namaste, mera naam '+(n||'Customer')+' hai. Mujhe electrician service chahiye. '+m),'_blank')}
-function ready(){return !SUPABASE_URL.includes('YOUR_')&&!SUPABASE_ANON_KEY.includes('YOUR_')&&window.supabase}
-if(ready()){db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);document.getElementById('setupMsg').classList.add('hidden');document.getElementById('loginBox').classList.remove('hidden');loadGallery();db.auth.getSession().then(x=>{if(x.data.session)showAdmin()})}
-async function login(){let {error}=await db.auth.signInWithPassword({email:email.value,password:password.value});if(error)return alert(error.message);showAdmin()}
-async function showAdmin(){admin=true;loginBox.classList.add('hidden');adminBox.classList.remove('hidden');loadAdmin()}
-async function logout(){await db.auth.signOut();admin=false;adminBox.classList.add('hidden');loginBox.classList.remove('hidden')}
-async function loadGallery(){if(!db)return;let {data,error}=await db.from('portfolio_images').select('*').order('created_at',{ascending:false});let g=document.getElementById('galleryGrid');if(error||!data?.length){g.innerHTML='<div class="empty">अभी फोटो नहीं जोड़ी गई हैं।</div>';return}g.innerHTML='';data.forEach(x=>{let u=db.storage.from(BUCKET).getPublicUrl(x.file_path).data.publicUrl;let a=document.createElement('article');a.className='photo';let im=document.createElement('img');im.src=u;let p=document.createElement('p');p.textContent=x.caption||'हमारा काम';a.append(im,p);g.append(a)})}
-async function upload(){if(!admin)return;let f=photo.files[0],s=document.getElementById('status');if(!f)return s.textContent='पहले फोटो चुनें।';if(!f.type.startsWith('image/')||f.size>5*1024*1024)return s.textContent='JPG/PNG/WebP फोटो 5 MB से छोटी रखें।';let path=Date.now()+'-'+f.name.replace(/[^a-z0-9.-]/gi,'-');s.textContent='अपलोड हो रहा है...';let {error:e}=await db.storage.from(BUCKET).upload(path,f);if(e)return s.textContent=e.message;let {error}=await db.from('portfolio_images').insert({caption:caption.value,file_path:path});if(error){await db.storage.from(BUCKET).remove([path]);return s.textContent=error.message}s.textContent='फोटो अपलोड हो गई।';photo.value='';caption.value='';loadGallery();loadAdmin()}
-async function loadAdmin(){let {data,error}=await db.from('portfolio_images').select('*').order('created_at',{ascending:false});let box=document.getElementById('adminPhotos');box.innerHTML='';if(error)return;data.forEach(x=>{let u=db.storage.from(BUCKET).getPublicUrl(x.file_path).data.publicUrl,d=document.createElement('div');d.className='adminItem';let im=document.createElement('img');im.src=u;let p=document.createElement('p');p.textContent=x.caption||'Photo';let b=document.createElement('button');b.className='btn';b.textContent='Delete';b.onclick=async()=>{if(!confirm('फोटो डिलीट करें?'))return;let r=await db.storage.from(BUCKET).remove([x.file_path]);if(r.error)return alert(r.error.message);let q=await db.from('portfolio_images').delete().eq('id',x.id);if(q.error)return alert(q.error.message);loadGallery();loadAdmin()};d.append(im,p,b);box.append(d)})}
-  <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Inter:wght@400;600;700&display=swap');
+  <header>
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#">Ranjeet Electrical</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#rates">Rate List</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-  :root {
-    --bg: #f6f7fb;
-    --card: #ffffff;
-    --ink: #111827;
-    --muted: #4b5563;
-    --brand: #0f4c81;
-    --accent: #f59e0b;
-    --border: #e5e7eb;
-  }
+  <div class="hero">
+    <div class="wrap">
+      <p style="margin:0 0 6px;font-size:0.85rem;letter-spacing:0.06em;">PROFESSIONAL ELECTRICIAN SERVICES • MUMBAI</p>
+      <h1>आपके घर की बिजली का भरोसेमंद समाधान।</h1>
+      <p>House Wiring, Flat Wiring, Electrical Repair और Fitting के लिए संपर्क करें। साफ-सुथरा काम और सुरक्षा पर पूरा ध्यान।</p>
+      <div class="btn-row">
+        <a class="btn" href="#contact">काम बुक करें</a>
+        <a class="btn secondary" href="#gallery">हमारा काम देखें</a>
+      </div>
+      <ul class="checks">
+        <li>✓ Quality Work</li>
+        <li>✓ Safety First</li>
+        <li>✓ Direct WhatsApp Contact</li>
+      </ul>
+    </div>
+  </div>
 
-  * {
-    box-sizing: border-box;
-  }
+  <main>
+    <section id="services">
+      <div class="wrap">
+        <h2>हमारी इलेक्ट्रिकल सर्विस</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>House Wiring</h3>
+            <p>नए घरों के लिए सुरक्षित और साफ वायरिंग।</p>
+          </div>
+          <div class="card">
+            <h3>Flat Wiring</h3>
+            <p>फ्लैट में MCB, DB बॉक्स और पॉइंट फिटिंग।</p>
+          </div>
+          <div class="card">
+            <h3>Light &amp; Fan Fitting</h3>
+            <p>सीलिंग फैन, झूमर, LED लाइट और सॉकेट इंस्टॉलेशन।</p>
+          </div>
+          <div class="card">
+            <h3>Fault &amp; Repair</h3>
+            <p>शॉर्ट सर्किट, ट्रिपिंग और स्विचबोर्ड की मरम्मत।</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  body {
-    margin: 0;
-    font-family: 'Noto Sans Devanagari', 'Inter', system-ui, -apple-system, sans-serif;
-    background: var(--bg);
-    color: var(--ink);
-    line-height: 1.65;
-  }
+    <section class="alt" id="rates">
+      <div class="wrap">
+        <h2>अनुमानित रेट लिस्ट</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Basic Inspection</h3>
+            <p>जांच और छोटे फॉल्ट की पहचान — संपर्क करके पूछें।</p>
+          </div>
+          <div class="card">
+            <h3>Switch / Socket Change</h3>
+            <p>मौजूदा बोर्ड में स्विच या सॉकेट बदलना।</p>
+          </div>
+          <div class="card">
+            <h3>Fan / Light Fitting</h3>
+            <p>पॉइंट तैयार होने पर फैन या लाइट लगाना।</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  header, nav {
-    background: var(--brand);
-    color: #ffffff;
-    padding: 14px 20px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-  }
+    <section id="gallery">
+      <div class="wrap">
+        <h2>हमारा काम (Gallery)</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>DB Box Dressing</h3>
+            <p>व्यवस्थित MCB और न्यूट्रल/अर्थिंग कनेक्शन।</p>
+          </div>
+          <div class="card">
+            <h3>Modular Switchboard</h3>
+            <p>साफ कटिंग और मजबूत फिटिंग।</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  nav a, header a {
-    color: #ffffff;
-    text-decoration: none;
-    padding: 8px 14px;
-    border-radius: 8px;
-    background: rgba(255, 255, 255, 0.14);
-    font-weight: 600;
-    display: inline-block;
-  }
+    <section class="alt" id="contact">
+      <div class="wrap">
+        <h2>संपर्क करें (Mumbai)</h2>
+        <form class="form-box" onsubmit="sendEnquiry(event)">
+          <input id="name" type="text" placeholder="आपका नाम" required>
+          <input id="phone" type="tel" placeholder="मोबाइल / WhatsApp नंबर" required>
+          <textarea id="msg" rows="3" placeholder="काम का विवरण (जैसे: Flat Wiring, Fan Fitting)" required></textarea>
+          <button class="btn" type="submit">WhatsApp पर Enquiry भेजें</button>
+        </form>
+      </div>
+    </section>
+  </main>
 
-  nav a:hover, header a:hover {
-    background: var(--accent);
-    color: #111827;
-  }
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ranjeet Electrical Services • Mumbai</div>
+  </footer>
 
-  main, section, .container {
-    max-width: 960px;
-    margin: 20px auto;
-    padding: 20px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
-  }
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-  h1, h2, h3 {
-    margin-top: 0;
-    line-height: 1.3;
-    color: var(--brand);
-  }
-
-  a {
-    color: var(--brand);
-  }
-
-  button, .btn, a[href*="wa.me"], a[href*="tel:"] {
-    display: inline-block;
-    padding: 10px 18px;
-    border-radius: 10px;
-    background: var(--brand);
-    color: #ffffff;
-    text-decoration: none;
-    font-weight: 600;
-    border: none;
-    margin: 6px 6px 6px 0;
-  }
-
-  ul, ol {
-    padding-left: 20px;
-  }
-</style>
-</script>
-</body></html>
+    function sendEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const msg = document.getElementById('msg').value.trim();
+      const text = encodeURIComponent(`नमस्ते रंजीत जी, नाम: ${name}, फ़ोन: ${phone}, काम: ${msg}`);
+      window.open(`https://wa.me/?text=${text}`, '_blank');
+    }
+  </script>
+</body>
+</html>
